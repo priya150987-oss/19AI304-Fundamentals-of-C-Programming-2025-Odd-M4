@@ -40,9 +40,49 @@
   Otherwise, display **"Date is invalid."**
 ### Step 14: 
   Stop
-# Program:
-# Output:
-# Result: 
+# Program:#include <stdio.h>
+
+// Function prototypes
+int max(int a, int b);
+int min(int a, int b);
+
+int main(void) {
+    int num1, num2, maximum, minimum;
+
+    printf("Enter first number: ");
+    if (scanf("%d", &num1) != 1) {
+        printf("Invalid input.\n");
+        return 1;
+    }
+
+    printf("Enter second number: ");
+    if (scanf("%d", &num2) != 1) {
+        printf("Invalid input.\n");
+        return 1;
+    }
+
+    // Call user-defined functions with arguments and store return values
+    maximum = max(num1, num2);
+    minimum = min(num1, num2);
+
+    printf("\nMaximum value: %d\n", maximum);
+    printf("Minimum value: %d\n", minimum);
+
+    return 0;
+}
+
+// Returns the larger of two integers
+int max(int a, int b) {
+    return (a > b) ? a : b;
+}
+
+// Returns the smaller of two integers
+int min(int a, int b) {
+    return (a < b) ? a : b;
+}
+# Output:<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/0e7638b8-5293-46f6-b2ee-aaa9bf398f92" />
+
+# Result:
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
 
@@ -88,8 +128,48 @@ Thus, the program was implemented and executed successfully, and the required ou
   Display the returned maximum and minimum values.
 ### Step 13: 
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+// Function prototypes
+int max(int a, int b);
+int min(int a, int b);
+
+int main(void) {
+    int num1, num2, maximum, minimum;
+
+    printf("Enter first number: ");
+    if (scanf("%d", &num1) != 1) {
+        printf("Invalid input.\n");
+        return 1;
+    }
+
+    printf("Enter second number: ");
+    if (scanf("%d", &num2) != 1) {
+        printf("Invalid input.\n");
+        return 1;
+    }
+
+    // Call user-defined functions with arguments and store return values
+    maximum = max(num1, num2);
+    minimum = min(num1, num2);
+
+    printf("\nMaximum value: %d\n", maximum);
+    printf("Minimum value: %d\n", minimum);
+
+    return 0;
+}
+
+// Returns the larger of two integers
+int max(int a, int b) {
+    return (a > b) ? a : b;
+}
+
+// Returns the smaller of two integers
+int min(int a, int b) {
+    return (a < b) ? a : b;
+}
+# Output:<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/a44808ad-bf01-427d-aa5c-9980793cc11e" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -136,8 +216,48 @@ Thus, the program was implemented and executed successfully, and the required ou
  Print the returned Celsius value in `main()`.
 ### Step 11: 
  Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+// Function prototypes
+int max(int a, int b);
+int min(int a, int b);
+
+int main(void) {
+    int num1, num2, maximum, minimum;
+
+    printf("Enter first number: ");
+    if (scanf("%d", &num1) != 1) {
+        printf("Invalid input.\n");
+        return 1;
+    }
+
+    printf("Enter second number: ");
+    if (scanf("%d", &num2) != 1) {
+        printf("Invalid input.\n");
+        return 1;
+    }
+
+    // Call user-defined functions with arguments and store return values
+    maximum = max(num1, num2);
+    minimum = min(num1, num2);
+
+    printf("\nMaximum value: %d\n", maximum);
+    printf("Minimum value: %d\n", minimum);
+
+    return 0;
+}
+
+// Returns the larger of two integers
+int max(int a, int b) {
+    return (a > b) ? a : b;
+}
+
+// Returns the smaller of two integers
+int min(int a, int b) {
+    return (a < b) ? a : b;
+}
+# Output:<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/7eba2186-4d86-411f-baba-91fc0a3a70f4" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -184,8 +304,48 @@ Thus, the program was implemented and executed successfully, and the required ou
 - Call `spiralPrint(R, C, a)` to print the elements in spiral order.
 ### Step 7: 
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+// Function prototypes
+int max(int a, int b);
+int min(int a, int b);
+
+int main(void) {
+    int num1, num2, maximum, minimum;
+
+    printf("Enter first number: ");
+    if (scanf("%d", &num1) != 1) {
+        printf("Invalid input.\n");
+        return 1;
+    }
+
+    printf("Enter second number: ");
+    if (scanf("%d", &num2) != 1) {
+        printf("Invalid input.\n");
+        return 1;
+    }
+
+    // Call user-defined functions with arguments and store return values
+    maximum = max(num1, num2);
+    minimum = min(num1, num2);
+
+    printf("\nMaximum value: %d\n", maximum);
+    printf("Minimum value: %d\n", minimum);
+
+    return 0;
+}
+
+// Returns the larger of two integers
+int max(int a, int b) {
+    return (a > b) ? a : b;
+}
+
+// Returns the smaller of two integers
+int min(int a, int b) {
+    return (a < b) ? a : b;
+}
+# Output:<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/612d578c-a766-453f-bbf6-e9342eebf87a" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -219,8 +379,48 @@ To build a C program to convert a string as described above, using a user-define
  - Print the modified string.
 ### Step 6: 
  Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+// Function prototypes
+int max(int a, int b);
+int min(int a, int b);
+
+int main(void) {
+    int num1, num2, maximum, minimum;
+
+    printf("Enter first number: ");
+    if (scanf("%d", &num1) != 1) {
+        printf("Invalid input.\n");
+        return 1;
+    }
+
+    printf("Enter second number: ");
+    if (scanf("%d", &num2) != 1) {
+        printf("Invalid input.\n");
+        return 1;
+    }
+
+    // Call user-defined functions with arguments and store return values
+    maximum = max(num1, num2);
+    minimum = min(num1, num2);
+
+    printf("\nMaximum value: %d\n", maximum);
+    printf("Minimum value: %d\n", minimum);
+
+    return 0;
+}
+
+// Returns the larger of two integers
+int max(int a, int b) {
+    return (a > b) ? a : b;
+}
+
+// Returns the smaller of two integers
+int min(int a, int b) {
+    return (a < b) ? a : b;
+}
+# Output:<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/10d7ac64-6553-4058-9fed-40c58ca1b455" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
